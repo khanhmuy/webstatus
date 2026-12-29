@@ -4,17 +4,17 @@
     "url": "https://share.hmuy.fyi",
     "icon": "https://icons.duckduckgo.com/ip3/share.hmuy.fyi.ico",
     "slug": "picoshare",
-    "status": "up",
-    "uptime": "92.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "47.80%",
+    "status": "down",
+    "uptime": "92.98%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "51.32%",
     "uptimeMonth": "76.45%",
-    "uptimeYear": "85.68%",
-    "time": 3769,
-    "timeDay": 821,
-    "timeWeek": 972,
-    "timeMonth": 2069,
-    "timeYear": 3667,
+    "uptimeYear": "85.75%",
+    "time": 3767,
+    "timeDay": 428,
+    "timeWeek": 894,
+    "timeMonth": 2014,
+    "timeYear": 3659,
     "dailyMinutesDown": {
       "2025-12-31": 857,
       "2025-12-30": 1440,
@@ -103,7 +103,8 @@
       "2026-12-20": 1440,
       "2026-12-19": 1322,
       "2026-12-26": 170,
-      "2026-12-27": 374
+      "2026-12-27": 374,
+      "2026-12-29": 1
     }
   },
   {
@@ -111,17 +112,17 @@
     "url": "https://bin.hmuy.fyi",
     "icon": "https://icons.duckduckgo.com/ip3/bin.hmuy.fyi.ico",
     "slug": "microbin",
-    "status": "up",
+    "status": "down",
     "uptime": "92.31%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "47.80%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "51.32%",
     "uptimeMonth": "76.45%",
-    "uptimeYear": "85.22%",
-    "time": 3831,
-    "timeDay": 1221,
-    "timeWeek": 1154,
-    "timeMonth": 2229,
-    "timeYear": 3756,
+    "uptimeYear": "85.29%",
+    "time": 3829,
+    "timeDay": 626,
+    "timeWeek": 1061,
+    "timeMonth": 2170,
+    "timeYear": 3747,
     "dailyMinutesDown": {
       "2025-12-31": 857,
       "2025-12-30": 1440,
@@ -213,7 +214,8 @@
       "2026-12-20": 1440,
       "2026-12-19": 1322,
       "2026-12-26": 170,
-      "2026-12-27": 373
+      "2026-12-27": 373,
+      "2026-12-29": 1
     }
   },
   {
@@ -221,17 +223,17 @@
     "url": "https://jellyfin.hmuy.fyi",
     "icon": "https://icons.duckduckgo.com/ip3/jellyfin.hmuy.fyi.ico",
     "slug": "jellyfin",
-    "status": "up",
+    "status": "down",
     "uptime": "92.44%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "47.81%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "51.33%",
     "uptimeMonth": "76.46%",
-    "uptimeYear": "85.66%",
-    "time": 3470,
-    "timeDay": 1836,
-    "timeWeek": 1411,
-    "timeMonth": 2607,
-    "timeYear": 4111,
+    "uptimeYear": "85.73%",
+    "time": 3464,
+    "timeDay": 938,
+    "timeWeek": 1297,
+    "timeMonth": 2538,
+    "timeYear": 4102,
     "dailyMinutesDown": {
       "2025-12-31": 857,
       "2025-12-30": 1440,
@@ -319,7 +321,8 @@
       "2026-12-20": 1440,
       "2026-12-19": 1321,
       "2026-12-26": 170,
-      "2026-12-27": 373
+      "2026-12-27": 373,
+      "2026-12-29": 0
     }
   },
   {
@@ -327,17 +330,17 @@
     "url": "https://ss.hmuy.fyi",
     "icon": "https://icons.duckduckgo.com/ip3/ss.hmuy.fyi.ico",
     "slug": "screenshots",
-    "status": "up",
+    "status": "down",
     "uptime": "92.14%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "47.81%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "51.34%",
     "uptimeMonth": "76.46%",
-    "uptimeYear": "85.60%",
-    "time": 3930,
-    "timeDay": 1170,
-    "timeWeek": 1264,
-    "timeMonth": 2579,
-    "timeYear": 3937,
+    "uptimeYear": "85.67%",
+    "time": 3928,
+    "timeDay": 603,
+    "timeWeek": 1162,
+    "timeMonth": 2510,
+    "timeYear": 3928,
     "dailyMinutesDown": {
       "2025-12-31": 857,
       "2025-12-30": 1440,
@@ -425,7 +428,8 @@
       "2026-12-20": 1440,
       "2026-12-19": 1321,
       "2026-12-26": 171,
-      "2026-12-27": 373
+      "2026-12-27": 373,
+      "2026-12-29": 0
     }
   }
 ]
